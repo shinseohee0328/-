@@ -161,9 +161,9 @@ document.addEventListener("DOMContentLoaded", (event) => {
   });
 
 
-  //marquee는 같은 글자 줄을 여러개 복사해서 끝없이 흐르는 것 처럼 보이게 한다
+  //maquee는 같은 글자 줄을 여러개 복사해서 끝없이 흐르는 것 처럼 보이게 한다
   function marquee() {
-    document.querySelectorAll('.marquee_wrap').forEach((wrap) => {
+    document.querySelectorAll('.maquee_wrap').forEach((wrap) => {
       const row = wrap.querySelector('.marquee_row');
       //기준 줄이 없으면 복사할 것도 없으니 건너띈다
       if (!row) return;
